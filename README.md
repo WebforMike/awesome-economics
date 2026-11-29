@@ -64,7 +64,6 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Bureau of Labor Statistics](https://www.bls.gov/) – Employment, inflation, and wage data.
 - [Eurostat](https://ec.europa.eu/eurostat) – European Union economic statistics.
 - [UN Data](https://data.un.org/) – Global economic and social indicators.
-- [Open Economic Data](https://openeconomicdata.org/) – Index of open economic datasets.
 - [Eulerpool](https://eulerpool.com/developers) – Financial data API with macroeconomic series from FRED, ECB, IMF, World Bank, Eurostat, OECD and BIS.
 - [Quotelinks Credit Market Data](https://www.quotelinks.com/api/credit-market-data/) – Free JSON API for the NY Fed corporate bond distress index, Treasury HQM corporate yield curve and CFTC credit default swap data.
 
